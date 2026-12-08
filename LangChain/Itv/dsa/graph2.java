@@ -1,4 +1,4 @@
-class tree2 {
+class graph2 {
 
     public void dfs(char[][] board,int i, int j){
 
