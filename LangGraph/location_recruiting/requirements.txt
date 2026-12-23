@@ -1,0 +1,7 @@
+streamlit>=1.35,<2
+langgraph>=1.0,<2
+langchain-openai>=1.0,<2
+python-dotenv>=1.0,<2
+pydantic>=2,<3
+pypdf>=4,<8
+python-docx>=1,<2
